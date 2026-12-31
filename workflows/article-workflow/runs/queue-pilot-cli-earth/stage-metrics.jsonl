@@ -1,0 +1,1 @@
+{"stage": "research", "attempt": 1, "retries": 0, "inputs": ["topic.txt"], "skill": null, "web_search": true, "prompt_bytes": 845, "log": "research-1.log", "status": "failed", "exit_code": 1, "duration_seconds": 1.582, "usage": null}

@@ -1,0 +1,36 @@
+{
+  "key": "id",
+  "added": {
+    "006": {
+      "id": "006",
+      "name": "Лимонад",
+      "category": "Напитки",
+      "price": "6.80",
+      "in_stock": "yes"
+    }
+  },
+  "removed": {
+    "003": {
+      "id": "003",
+      "name": "Круассан",
+      "category": "Выпечка",
+      "price": "4.20",
+      "in_stock": "yes"
+    }
+  },
+  "changed": {
+    "002": {
+      "price": {
+        "before": "5.50",
+        "after": "6.00"
+      }
+    },
+    "005": {
+      "in_stock": {
+        "before": "yes",
+        "after": "no"
+      }
+    }
+  },
+  "unchanged": 2
+}

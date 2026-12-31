@@ -1,0 +1,28 @@
+{
+  "status": "failed",
+  "issue": "Проверка: Не пройдены сценарии: spaces",
+  "scenario": "mismatch",
+  "started": "2026-12-31T07:24:06.586254+00:00",
+  "cli": null,
+  "stages": {
+    "planning": "passed",
+    "execution": "passed",
+    "review": "failed"
+  },
+  "attempts": {
+    "planning": 1,
+    "execution": 1,
+    "review": 1
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [
+    "duplicates",
+    "empty"
+  ],
+  "interruptions": [],
+  "finished": "2026-12-31T07:24:06.795734+00:00"
+}

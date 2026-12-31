@@ -1,0 +1,15 @@
+{
+  "status": "interrupted",
+  "stages": {
+    "planning": "passed",
+    "execution": "passed",
+    "review": "interrupted"
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [],
+  "issue": "Проверка: Учебный обрыв связи с сервисом эталонных данных."
+}

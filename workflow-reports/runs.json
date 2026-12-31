@@ -1,0 +1,1829 @@
+{
+  "generated": "2026-12-31T07:25:36.859686+00:00",
+  "schema": 1,
+  "runs": [
+    {
+      "title": "Нормализовать список имён · Обрыв связи",
+      "status": "completed",
+      "started": "2026-12-31T07:25:34.320959+00:00",
+      "finished": "2026-12-31T07:25:36.555822+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Проверка",
+          "status": "completed",
+          "attempts": 2
+        }
+      ],
+      "issue": "",
+      "timeline": [
+        {
+          "name": "Проверка",
+          "status": "interrupted",
+          "detail": "Учебный обрыв связи с сервисом эталонных данных.",
+          "time": null
+        }
+      ],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-oozg79ui/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-oozg79ui/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-oozg79ui/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-oozg79ui",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA",
+      "seconds": 2
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "failed",
+      "started": "2026-12-31T07:24:07.228797+00:00",
+      "finished": "2026-12-31T07:24:07.335743+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "issue": "Планирование: cmd вернул код 3. Журнал: planning-1.log.",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-j50tcj3k/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-j50tcj3k/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-j50tcj3k/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-j50tcj3k",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA",
+      "seconds": 0
+    },
+    {
+      "title": "Нормализовать список имён · Расхождение",
+      "status": "failed",
+      "started": "2026-12-31T07:24:06.586254+00:00",
+      "finished": "2026-12-31T07:24:06.795734+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Проверка",
+          "status": "failed",
+          "attempts": 1
+        }
+      ],
+      "issue": "Проверка: Не пройдены сценарии: spaces",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-kyjk6d4y/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-kyjk6d4y/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-kyjk6d4y/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-kyjk6d4y",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA",
+      "seconds": 0
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "completed",
+      "started": "2026-12-31T07:24:05.914626+00:00",
+      "finished": "2026-12-31T07:24:06.130782+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Проверка",
+          "status": "completed",
+          "attempts": 1
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-d98zewcu/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-d98zewcu/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-d98zewcu/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-d98zewcu",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA",
+      "seconds": 0
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "running",
+      "started": "2026-12-31T07:23:56.733491+00:00",
+      "finished": null,
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Выполнение",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-cznfkjhu/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-cznfkjhu",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Расхождение",
+      "status": "running",
+      "started": "2026-12-31T07:23:56.521035+00:00",
+      "finished": null,
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Выполнение",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-643xm2t7/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-643xm2t7",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "running",
+      "started": "2026-12-31T07:23:56.279355+00:00",
+      "finished": null,
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Выполнение",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-hje8c9ga/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-hje8c9ga",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Обрыв связи",
+      "status": "blocked",
+      "started": "2026-12-31T06:57:28.039100+00:00",
+      "finished": "2026-12-29T14:35:25+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Проверка",
+          "status": "blocked",
+          "attempts": null
+        }
+      ],
+      "issue": "Учебная имитация внешнего блокера: сервис эталонных данных недоступен. Повторить проверку после восстановления.",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-cy_bk66l/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-cy_bk66l/summary.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-cy_bk66l",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "completed",
+      "started": "2026-12-31T06:57:28.039100+00:00",
+      "finished": "2026-12-29T14:35:25+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Проверка",
+          "status": "completed",
+          "attempts": null
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-mm9v_uuc/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-mm9v_uuc/summary.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-mm9v_uuc",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Расхождение",
+      "status": "failed",
+      "started": "2026-12-31T06:57:28.039100+00:00",
+      "finished": "2026-12-29T14:35:25+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Проверка",
+          "status": "failed",
+          "attempts": null
+        }
+      ],
+      "issue": "Проверка: Не пройдены сценарии: spaces",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-udoc28mg/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-udoc28mg/summary.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-udoc28mg",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Обрыв связи",
+      "status": "interrupted",
+      "started": "2026-12-31T06:57:28.037087+00:00",
+      "finished": "2026-12-29T14:46:27+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Проверка",
+          "status": "interrupted",
+          "attempts": 1
+        }
+      ],
+      "issue": "Проверка: Учебный обрыв связи с сервисом эталонных данных.",
+      "timeline": [
+        {
+          "name": "Проверка",
+          "status": "interrupted",
+          "detail": "Учебный обрыв связи с сервисом эталонных данных.",
+          "time": null
+        }
+      ],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-qc1t7cot/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-qc1t7cot/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-qc1t7cot/checkpoint.json"
+        }
+      ],
+      "resume": "python3 -B workflows/test-workflow/scripts/run.py --resume workflows/test-workflow/runs/run-qc1t7cot",
+      "id": "run-qc1t7cot",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Почему Земля круглая",
+      "status": "completed",
+      "started": "2026-12-30T11:59:42+00:00",
+      "finished": "2026-12-30T12:00:42+00:00",
+      "stages": [
+        {
+          "name": "Источники",
+          "status": "completed",
+          "detail": "Повторно открыты источники NASA и NOAA. Факты сохранены.",
+          "attempts": 1
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "detail": "Пилотный черновик с намеренным превышением лимита: 210 слов.",
+          "attempts": 1
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "attempts": 2,
+          "detail": "Убрано повторяющееся объяснение в последнем абзаце. 156 слов."
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "detail": "Попытка 2. NASA подтверждает роль притяжения, NOAA — экваториальное утолщение и неровности. После удаления повтора связь между причинами и формой Земли сохранена. 156 слов, строгий языковой аудит пройден.",
+          "attempts": 1
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "completed",
+          "detail": "156 слов"
+        }
+      ],
+      "timeline": [
+        {
+          "name": "Готовность статьи",
+          "status": "running",
+          "time": "2026-12-30T11:59:42+00:00",
+          "detail": "Подготовка в текущей сессии агент.",
+          "label": "Открыт для продолжения"
+        },
+        {
+          "name": "Источники",
+          "status": "blocked",
+          "time": "2026-12-30T11:59:43+00:00",
+          "detail": "Подготовь sources.json.",
+          "label": null
+        },
+        {
+          "name": "Черновик",
+          "status": "blocked",
+          "time": "2026-12-30T11:59:43+00:00",
+          "detail": "Подготовь sources.json.",
+          "label": null
+        },
+        {
+          "name": "Источники",
+          "status": "running",
+          "time": "2026-12-30T12:00:11+00:00",
+          "detail": "Подготовлены входы: research-input.json.",
+          "label": null
+        },
+        {
+          "name": "Источники",
+          "status": "completed",
+          "time": "2026-12-30T12:00:14+00:00",
+          "detail": "Повторно открыты источники NASA и NOAA. Факты сохранены.",
+          "label": null
+        },
+        {
+          "name": "Черновик",
+          "status": "running",
+          "time": "2026-12-30T12:00:14+00:00",
+          "detail": "Подготовлены входы: draft-input.json.",
+          "label": null
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "time": "2026-12-30T12:00:14+00:00",
+          "detail": "Пилотный черновик с намеренным превышением лимита: 210 слов.",
+          "label": null
+        },
+        {
+          "name": "Вычитка",
+          "status": "running",
+          "time": "2026-12-30T12:00:14+00:00",
+          "detail": "Подготовлены входы: edit-input.json.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "running",
+          "time": "2026-12-30T12:00:15+00:00",
+          "detail": "Объём. Длина статьи 210 слов. Требуется 150–200. Скорректируй объём и сохрани новый candidate.txt.",
+          "label": "Возврат на исправление"
+        },
+        {
+          "name": "Вычитка",
+          "status": "running",
+          "time": "2026-12-30T12:00:16+00:00",
+          "detail": "Подготовлены входы: edit-input.json.",
+          "label": null
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "time": "2026-12-30T12:00:39+00:00",
+          "detail": "Убрано повторяющееся объяснение в последнем абзаце. 156 слов.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "running",
+          "time": "2026-12-30T12:00:40+00:00",
+          "detail": "Подготовлены входы: review-input.json.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "time": "2026-12-30T12:00:40+00:00",
+          "detail": "Попытка 2. NASA подтверждает роль притяжения, NOAA — экваториальное утолщение и неровности. После удаления повтора связь между причинами и формой Земли сохранена. 156 слов, строгий языковой аудит пройден.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T12:00:41+00:00",
+          "detail": "156 слов",
+          "label": null
+        },
+        {
+          "name": "Прогон",
+          "status": "completed",
+          "time": "2026-12-30T12:00:42+00:00",
+          "detail": "Пилот проверки и возврата завершён. Публикация не входила в этот прогон.",
+          "label": null
+        }
+      ],
+      "issue": "",
+      "kind": "Пилот",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/article-workflow/runs/queue-pilot-article-rework/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/article-workflow/runs/queue-pilot-article-rework/events.jsonl"
+        },
+        {
+          "label": "Статья",
+          "href": "../workflows/article-workflow/runs/queue-pilot-article-rework/article.txt"
+        },
+        {
+          "label": "Замечание ревью",
+          "href": "../workflows/article-workflow/runs/queue-pilot-article-rework/feedback.json"
+        },
+        {
+          "label": "Источники",
+          "href": "../workflows/article-workflow/runs/queue-pilot-article-rework/sources.json"
+        }
+      ],
+      "resume": null,
+      "id": "queue-pilot-article-rework",
+      "workflow": "article-workflow",
+      "workflowName": "Статьи для Telegram",
+      "seconds": 60
+    },
+    {
+      "title": "01-original.csv → 03-reordered.csv",
+      "status": "completed",
+      "started": "2026-12-30T09:03:18.758157+00:00",
+      "finished": "2026-12-30T09:03:18.763788+00:00",
+      "stages": [
+        {
+          "name": "Подготовка CSV",
+          "status": "completed",
+          "attempts": 1,
+          "seconds": 0.002
+        },
+        {
+          "name": "Сравнение строк",
+          "status": "completed",
+          "attempts": 1,
+          "seconds": 0.001
+        },
+        {
+          "name": "Проверка результата",
+          "status": "completed",
+          "attempts": 1,
+          "seconds": 0.001
+        }
+      ],
+      "timeline": [
+        {
+          "name": "validate",
+          "status": "running",
+          "time": "2026-12-30T09:03:18.759401+00:00",
+          "detail": "Подготовка CSV"
+        },
+        {
+          "name": "validate",
+          "status": "completed",
+          "time": "2026-12-30T09:03:18.761135+00:00",
+          "detail": "Подготовка CSV"
+        },
+        {
+          "name": "compare",
+          "status": "running",
+          "time": "2026-12-30T09:03:18.761646+00:00",
+          "detail": "Сравнение строк"
+        },
+        {
+          "name": "compare",
+          "status": "completed",
+          "time": "2026-12-30T09:03:18.762724+00:00",
+          "detail": "Сравнение строк"
+        },
+        {
+          "name": "verify",
+          "status": "running",
+          "time": "2026-12-30T09:03:18.763239+00:00",
+          "detail": "Проверка результата"
+        },
+        {
+          "name": "verify",
+          "status": "completed",
+          "time": "2026-12-30T09:03:18.764221+00:00",
+          "detail": "Проверка результата"
+        }
+      ],
+      "issue": "",
+      "resume": null,
+      "kind": "Локальный прогон",
+      "links": [
+        {
+          "label": "Запись прогона",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-reordered-001/run-report.json"
+        },
+        {
+          "label": "Проверенные данные",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-reordered-001/inputs.json"
+        },
+        {
+          "label": "Различия",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-reordered-001/comparison.json"
+        },
+        {
+          "label": "Текстовый итог",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-reordered-001/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-reordered-001/events.jsonl"
+        }
+      ],
+      "seconds": 0,
+      "batch": "csv-reordered-001",
+      "id": "queue-csv-reordered-001",
+      "workflow": "csv-compare-workflow",
+      "workflowName": "Сравнение CSV"
+    },
+    {
+      "title": "01-original.csv → 05-missing-id.csv",
+      "status": "failed",
+      "started": "2026-12-30T09:03:08.663405+00:00",
+      "finished": "2026-12-30T09:03:14+00:00",
+      "stages": [
+        {
+          "name": "Подготовка CSV",
+          "status": "failed",
+          "attempts": 1,
+          "seconds": 0.001
+        },
+        {
+          "name": "Сравнение строк",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка результата",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "timeline": [
+        {
+          "name": "validate",
+          "status": "running",
+          "time": "2026-12-30T09:03:08.664611+00:00",
+          "detail": "Подготовка CSV"
+        },
+        {
+          "name": "validate",
+          "status": "failed",
+          "time": "2026-12-30T09:03:08.666856+00:00",
+          "detail": "05-missing-id.csv: отсутствует колонка id."
+        }
+      ],
+      "issue": "Ожидаемая ошибка на этапе «Подготовка CSV»: в 05-missing-id.csv отсутствует колонка id.",
+      "resume": "python3 -B scripts/run.py resume queue-csv-missing-id-001",
+      "kind": "Локальный прогон",
+      "links": [
+        {
+          "label": "Запись прогона",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-missing-id-001/run-report.json"
+        },
+        {
+          "label": "Текстовый итог",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-missing-id-001/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-missing-id-001/events.jsonl"
+        }
+      ],
+      "seconds": 5,
+      "batch": "csv-missing-id-001",
+      "id": "queue-csv-missing-id-001",
+      "workflow": "csv-compare-workflow",
+      "workflowName": "Сравнение CSV"
+    },
+    {
+      "title": "01-original.csv → 02-updated.csv",
+      "status": "completed",
+      "started": "2026-12-30T09:02:59.935083+00:00",
+      "finished": "2026-12-30T09:02:59.940934+00:00",
+      "stages": [
+        {
+          "name": "Подготовка CSV",
+          "status": "completed",
+          "attempts": 1,
+          "seconds": 0.002
+        },
+        {
+          "name": "Сравнение строк",
+          "status": "completed",
+          "attempts": 1,
+          "seconds": 0.001
+        },
+        {
+          "name": "Проверка результата",
+          "status": "completed",
+          "attempts": 1,
+          "seconds": 0.001
+        }
+      ],
+      "timeline": [
+        {
+          "name": "validate",
+          "status": "running",
+          "time": "2026-12-30T09:02:59.936275+00:00",
+          "detail": "Подготовка CSV"
+        },
+        {
+          "name": "validate",
+          "status": "completed",
+          "time": "2026-12-30T09:02:59.938095+00:00",
+          "detail": "Подготовка CSV"
+        },
+        {
+          "name": "compare",
+          "status": "running",
+          "time": "2026-12-30T09:02:59.938610+00:00",
+          "detail": "Сравнение строк"
+        },
+        {
+          "name": "compare",
+          "status": "completed",
+          "time": "2026-12-30T09:02:59.939623+00:00",
+          "detail": "Сравнение строк"
+        },
+        {
+          "name": "verify",
+          "status": "running",
+          "time": "2026-12-30T09:02:59.940164+00:00",
+          "detail": "Проверка результата"
+        },
+        {
+          "name": "verify",
+          "status": "completed",
+          "time": "2026-12-30T09:02:59.943300+00:00",
+          "detail": "Проверка результата"
+        }
+      ],
+      "issue": "",
+      "resume": null,
+      "kind": "Локальный прогон",
+      "links": [
+        {
+          "label": "Запись прогона",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-updated-001/run-report.json"
+        },
+        {
+          "label": "Проверенные данные",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-updated-001/inputs.json"
+        },
+        {
+          "label": "Различия",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-updated-001/comparison.json"
+        },
+        {
+          "label": "Текстовый итог",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-updated-001/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/csv-compare-workflow/runs/queue-csv-updated-001/events.jsonl"
+        }
+      ],
+      "seconds": 0,
+      "batch": "csv-updated-001",
+      "id": "queue-csv-updated-001",
+      "workflow": "csv-compare-workflow",
+      "workflowName": "Сравнение CSV"
+    },
+    {
+      "title": "Почему Земля круглая",
+      "status": "completed",
+      "started": "2026-12-30T07:54:19+00:00",
+      "finished": "2026-12-30T08:06:21+00:00",
+      "stages": [
+        {
+          "name": "Источники",
+          "status": "completed",
+          "attempts": 2,
+          "detail": "Открыты NASA и NOAA. Сохранённые факты сверены с обеими страницами.",
+          "seconds": 1.764
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "detail": "Восстановлен черновик пакетного прогона, написанный по article-writing.",
+          "seconds": 0.002
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "detail": "Вычитка по pishi-normalno. Строгий аудит прошёл, 156 слов.",
+          "seconds": 0.271
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "detail": "Проверены факты, связность, соответствие теме и объём.",
+          "seconds": 0.002
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "completed",
+          "detail": "156 слов"
+        },
+        {
+          "name": "Сверка сообщения",
+          "status": "completed",
+          "attempts": 1,
+          "detail": "Точный текст найден в «Presse-papier». Статус: Отправлено в 10:39.",
+          "seconds": 0.293
+        }
+      ],
+      "timeline": [
+        {
+          "name": "Источники",
+          "status": "running",
+          "time": "2026-12-30T07:54:19+00:00",
+          "detail": "",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "failed",
+          "time": "2026-12-30T07:54:21+00:00",
+          "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/queue-pilot-cli-earth/research-1.log.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "running",
+          "time": "2026-12-30T08:00:08+00:00",
+          "detail": "Подготовка в текущей сессии агент.",
+          "label": "Открыт для продолжения"
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "running",
+          "time": "2026-12-30T08:00:57+00:00",
+          "detail": "Подготовка в текущей сессии агент.",
+          "label": "Открыт для продолжения"
+        },
+        {
+          "name": "Источники",
+          "status": "running",
+          "time": "2026-12-30T08:05:22+00:00",
+          "detail": "Повторное открытие сохранённых первоисточников.",
+          "label": null
+        },
+        {
+          "name": "Источники",
+          "status": "completed",
+          "time": "2026-12-30T08:05:24+00:00",
+          "detail": "Открыты NASA и NOAA. Сохранённые факты сверены с обеими страницами.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "running",
+          "time": "2026-12-30T08:05:51+00:00",
+          "detail": "Подготовка в текущей сессии агент.",
+          "label": "Открыт для продолжения"
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "time": "2026-12-30T08:05:51+00:00",
+          "detail": "Восстановлен черновик пакетного прогона, написанный по article-writing.",
+          "label": null
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "time": "2026-12-30T08:05:51+00:00",
+          "detail": "Вычитка по pishi-normalno. Строгий аудит прошёл, 156 слов.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "time": "2026-12-30T08:05:51+00:00",
+          "detail": "Проверены факты, связность, соответствие теме и объём.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T08:05:51+00:00",
+          "detail": "156 слов",
+          "label": null
+        },
+        {
+          "name": "Сверка сообщения",
+          "status": "running",
+          "time": "2026-12-30T08:06:21+00:00",
+          "detail": "Чтение уже отправленной статьи из истории группы.",
+          "label": null
+        },
+        {
+          "name": "Сверка сообщения",
+          "status": "completed",
+          "time": "2026-12-30T08:06:21+00:00",
+          "detail": "Точный текст найден в «Presse-papier». Статус: Отправлено в 10:39.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T08:07:24+00:00",
+          "detail": "156 слов",
+          "label": null
+        }
+      ],
+      "issue": "",
+      "kind": "Пилот",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/article-workflow/runs/queue-pilot-cli-earth/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/article-workflow/runs/queue-pilot-cli-earth/events.jsonl"
+        },
+        {
+          "label": "Статья",
+          "href": "../workflows/article-workflow/runs/queue-pilot-cli-earth/article.txt"
+        },
+        {
+          "label": "Источники",
+          "href": "../workflows/article-workflow/runs/queue-pilot-cli-earth/sources.json"
+        },
+        {
+          "label": "Сверка сообщения",
+          "href": "../workflows/article-workflow/runs/queue-pilot-cli-earth/publication-check.json"
+        },
+        {
+          "label": "Проверка очереди",
+          "href": "../workflows/article-workflow/runs/queue-pilot-cli-earth/queue-check.json"
+        }
+      ],
+      "resume": null,
+      "id": "queue-pilot-cli-earth",
+      "workflow": "article-workflow",
+      "workflowName": "Статьи для Telegram",
+      "seconds": 722
+    },
+    {
+      "title": "Есть ли жизнь на Марсе",
+      "status": "completed",
+      "started": "2026-12-30T07:41:09+00:00",
+      "finished": "2026-12-30T07:42:08+00:00",
+      "stages": [
+        {
+          "name": "Источники",
+          "status": "completed",
+          "attempts": 1,
+          "detail": "Открыты и прочитаны 3 источника, адреса и факты в sources.json."
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "detail": "Текущая сессия агент, скилл article-writing."
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден."
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "detail": "155 слов, факты сверены с источниками. Отдельная сессия CLI недоступна."
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "completed",
+          "detail": "155 слов"
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "attempts": 2,
+          "detail": "SUMMARY.md"
+        }
+      ],
+      "timeline": [
+        {
+          "name": "Источники",
+          "status": "running",
+          "time": "2026-12-30T07:41:09+00:00",
+          "detail": "",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "failed",
+          "time": "2026-12-30T07:41:10+00:00",
+          "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/queue-article-mars-life-001/research-1.log.",
+          "label": null
+        },
+        {
+          "name": "Источники",
+          "status": "completed",
+          "time": "2026-12-30T07:41:32+00:00",
+          "detail": "Открыты и прочитаны 3 источника, адреса и факты в sources.json.",
+          "label": null
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "time": "2026-12-30T07:41:32+00:00",
+          "detail": "Текущая сессия агент, скилл article-writing.",
+          "label": null
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "time": "2026-12-30T07:41:32+00:00",
+          "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "time": "2026-12-30T07:41:32+00:00",
+          "detail": "155 слов, факты сверены с источниками. Отдельная сессия CLI недоступна.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T07:41:32+00:00",
+          "detail": "155 слов",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "running",
+          "time": "2026-12-30T07:41:32+00:00",
+          "detail": "Открываем подтверждённую группу Presse-papier в Telegram Desktop.",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "running",
+          "time": "2026-12-30T07:42:06+00:00",
+          "detail": "В Telegram открыто несколько окон. Активируем окно с подтверждённым названием группы и сверяем его перед отправкой.",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "time": "2026-12-30T07:42:08+00:00",
+          "detail": "SUMMARY.md",
+          "label": null
+        }
+      ],
+      "issue": "",
+      "kind": null,
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/article-workflow/runs/queue-article-mars-life-001/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/article-workflow/runs/queue-article-mars-life-001/events.jsonl"
+        },
+        {
+          "label": "Статья",
+          "href": "../workflows/article-workflow/runs/queue-article-mars-life-001/article.txt"
+        },
+        {
+          "label": "Источники",
+          "href": "../workflows/article-workflow/runs/queue-article-mars-life-001/sources.json"
+        },
+        {
+          "label": "Подтверждение",
+          "href": "../workflows/article-workflow/runs/queue-article-mars-life-001/publication.json"
+        }
+      ],
+      "resume": null,
+      "batch": "article-mars-life-001",
+      "id": "queue-article-mars-life-001",
+      "workflow": "article-workflow",
+      "workflowName": "Статьи для Telegram",
+      "seconds": 59
+    },
+    {
+      "title": "Что такое Node.js",
+      "status": "completed",
+      "started": "2026-12-30T07:40:37+00:00",
+      "finished": "2026-12-30T07:40:59+00:00",
+      "stages": [
+        {
+          "name": "Источники",
+          "status": "completed",
+          "attempts": 1,
+          "detail": "Открыты и прочитаны 2 источника, адреса и факты в sources.json."
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "detail": "Текущая сессия агент, скилл article-writing."
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден."
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "detail": "157 слов, факты сверены с источниками. Отдельная сессия CLI недоступна."
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "completed",
+          "detail": "157 слов"
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "attempts": 1,
+          "detail": "SUMMARY.md"
+        }
+      ],
+      "timeline": [
+        {
+          "name": "Источники",
+          "status": "running",
+          "time": "2026-12-30T07:40:37+00:00",
+          "detail": "",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "failed",
+          "time": "2026-12-30T07:40:39+00:00",
+          "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/queue-article-nodejs-001/research-1.log.",
+          "label": null
+        },
+        {
+          "name": "Источники",
+          "status": "completed",
+          "time": "2026-12-30T07:40:57+00:00",
+          "detail": "Открыты и прочитаны 2 источника, адреса и факты в sources.json.",
+          "label": null
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "time": "2026-12-30T07:40:57+00:00",
+          "detail": "Текущая сессия агент, скилл article-writing.",
+          "label": null
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "time": "2026-12-30T07:40:57+00:00",
+          "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "time": "2026-12-30T07:40:57+00:00",
+          "detail": "157 слов, факты сверены с источниками. Отдельная сессия CLI недоступна.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T07:40:57+00:00",
+          "detail": "157 слов",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "running",
+          "time": "2026-12-30T07:40:57+00:00",
+          "detail": "Открываем подтверждённую группу Presse-papier в Telegram Desktop.",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "time": "2026-12-30T07:40:59+00:00",
+          "detail": "SUMMARY.md",
+          "label": null
+        }
+      ],
+      "issue": "",
+      "kind": null,
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/article-workflow/runs/queue-article-nodejs-001/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/article-workflow/runs/queue-article-nodejs-001/events.jsonl"
+        },
+        {
+          "label": "Статья",
+          "href": "../workflows/article-workflow/runs/queue-article-nodejs-001/article.txt"
+        },
+        {
+          "label": "Источники",
+          "href": "../workflows/article-workflow/runs/queue-article-nodejs-001/sources.json"
+        },
+        {
+          "label": "Подтверждение",
+          "href": "../workflows/article-workflow/runs/queue-article-nodejs-001/publication.json"
+        }
+      ],
+      "resume": null,
+      "batch": "article-nodejs-001",
+      "id": "queue-article-nodejs-001",
+      "workflow": "article-workflow",
+      "workflowName": "Статьи для Telegram",
+      "seconds": 22
+    },
+    {
+      "title": "Зачем кошке хвост",
+      "status": "completed",
+      "started": "2026-12-30T07:40:04+00:00",
+      "finished": "2026-12-30T07:40:28+00:00",
+      "stages": [
+        {
+          "name": "Источники",
+          "status": "completed",
+          "attempts": 1,
+          "detail": "Открыты и прочитаны 2 источника, адреса и факты в sources.json."
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "detail": "Текущая сессия агент, скилл article-writing."
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден."
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "detail": "155 слов, факты сверены с источниками. Отдельная сессия CLI недоступна."
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "completed",
+          "detail": "155 слов"
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "attempts": 1,
+          "detail": "SUMMARY.md"
+        }
+      ],
+      "timeline": [
+        {
+          "name": "Источники",
+          "status": "running",
+          "time": "2026-12-30T07:40:04+00:00",
+          "detail": "",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "failed",
+          "time": "2026-12-30T07:40:05+00:00",
+          "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/queue-article-cat-tail-001/research-1.log.",
+          "label": null
+        },
+        {
+          "name": "Источники",
+          "status": "completed",
+          "time": "2026-12-30T07:40:26+00:00",
+          "detail": "Открыты и прочитаны 2 источника, адреса и факты в sources.json.",
+          "label": null
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "time": "2026-12-30T07:40:26+00:00",
+          "detail": "Текущая сессия агент, скилл article-writing.",
+          "label": null
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "time": "2026-12-30T07:40:26+00:00",
+          "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "time": "2026-12-30T07:40:26+00:00",
+          "detail": "155 слов, факты сверены с источниками. Отдельная сессия CLI недоступна.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T07:40:26+00:00",
+          "detail": "155 слов",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "running",
+          "time": "2026-12-30T07:40:26+00:00",
+          "detail": "Открываем подтверждённую группу Presse-papier в Telegram Desktop.",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "time": "2026-12-30T07:40:28+00:00",
+          "detail": "SUMMARY.md",
+          "label": null
+        }
+      ],
+      "issue": "",
+      "kind": null,
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/article-workflow/runs/queue-article-cat-tail-001/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/article-workflow/runs/queue-article-cat-tail-001/events.jsonl"
+        },
+        {
+          "label": "Статья",
+          "href": "../workflows/article-workflow/runs/queue-article-cat-tail-001/article.txt"
+        },
+        {
+          "label": "Источники",
+          "href": "../workflows/article-workflow/runs/queue-article-cat-tail-001/sources.json"
+        },
+        {
+          "label": "Подтверждение",
+          "href": "../workflows/article-workflow/runs/queue-article-cat-tail-001/publication.json"
+        }
+      ],
+      "resume": null,
+      "batch": "article-cat-tail-001",
+      "id": "queue-article-cat-tail-001",
+      "workflow": "article-workflow",
+      "workflowName": "Статьи для Telegram",
+      "seconds": 24
+    },
+    {
+      "title": "Почему Земля круглая",
+      "status": "completed",
+      "started": "2026-12-30T07:37:01+00:00",
+      "finished": "2026-12-30T11:17:29+00:00",
+      "stages": [
+        {
+          "name": "Источники",
+          "status": "completed",
+          "attempts": 1,
+          "detail": "Открыты и прочитаны 2 источника, адреса и факты в sources.json."
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "detail": "Текущая сессия агент, скилл article-writing."
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден."
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "detail": "156 слов, факты сверены с источниками. Отдельная сессия CLI недоступна."
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "completed",
+          "detail": "156 слов"
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "attempts": 2,
+          "detail": "Текст совпал с сообщением в группе «Presse-papier». Отправлено в 10:39."
+        }
+      ],
+      "timeline": [
+        {
+          "name": "Источники",
+          "status": "running",
+          "time": "2026-12-30T07:37:01+00:00",
+          "detail": "",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "failed",
+          "time": "2026-12-30T07:37:03+00:00",
+          "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/queue-article-earth-shape-001/research-1.log.",
+          "label": null
+        },
+        {
+          "name": "Источники",
+          "status": "completed",
+          "time": "2026-12-30T07:38:44+00:00",
+          "detail": "Открыты и прочитаны 2 источника, адреса и факты в sources.json.",
+          "label": null
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "time": "2026-12-30T07:38:44+00:00",
+          "detail": "Текущая сессия агент, скилл article-writing.",
+          "label": null
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "time": "2026-12-30T07:38:44+00:00",
+          "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "time": "2026-12-30T07:38:44+00:00",
+          "detail": "156 слов, факты сверены с источниками. Отдельная сессия CLI недоступна.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T07:38:44+00:00",
+          "detail": "156 слов",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "running",
+          "time": "2026-12-30T07:38:44+00:00",
+          "detail": "Открываем подтверждённую группу Presse-papier в Telegram Desktop.",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "running",
+          "time": "2026-12-30T07:39:39+00:00",
+          "detail": "Открытие по ID не подтвердило заголовок. Проверяем ранее подтверждённую группу в списке чатов Telegram Desktop.",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "time": "2026-12-30T07:39:42+00:00",
+          "detail": "SUMMARY.md",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T08:00:08+00:00",
+          "detail": "156 слов",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T08:00:57+00:00",
+          "detail": "156 слов",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "time": "2026-12-30T08:00:57+00:00",
+          "detail": "SUMMARY.md",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T10:59:27+00:00",
+          "detail": "156 слов",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "time": "2026-12-30T11:17:29+00:00",
+          "detail": "Текст совпал с сообщением в группе «Presse-papier». Отправлено в 10:39.",
+          "label": null
+        }
+      ],
+      "issue": "",
+      "kind": null,
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/article-workflow/runs/queue-article-earth-shape-001/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/article-workflow/runs/queue-article-earth-shape-001/events.jsonl"
+        },
+        {
+          "label": "Статья",
+          "href": "../workflows/article-workflow/runs/queue-article-earth-shape-001/article.txt"
+        },
+        {
+          "label": "Источники",
+          "href": "../workflows/article-workflow/runs/queue-article-earth-shape-001/sources.json"
+        },
+        {
+          "label": "Подтверждение",
+          "href": "../workflows/article-workflow/runs/queue-article-earth-shape-001/publication.json"
+        }
+      ],
+      "resume": null,
+      "batch": "article-earth-shape-001",
+      "id": "queue-article-earth-shape-001",
+      "workflow": "article-workflow",
+      "workflowName": "Статьи для Telegram",
+      "seconds": 13228
+    },
+    {
+      "title": "Почему идёт дождь",
+      "status": "completed",
+      "started": "2026-12-30T07:01:52+00:00",
+      "finished": "2026-12-30T07:28:32+00:00",
+      "stages": [
+        {
+          "name": "Источники",
+          "status": "completed",
+          "attempts": 1,
+          "detail": "NOAA и Met Office, открыт оригинал каждой страницы."
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "detail": "Текущая сессия агент, скилл article-writing."
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "detail": "Скилл «Пиши нормально», строгий аудит пройден."
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "detail": "160 слов, сверено с источниками. Отдельная сессия CLI недоступна."
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "completed",
+          "detail": "160 слов"
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "detail": "SUMMARY.md",
+          "attempts": 1
+        }
+      ],
+      "timeline": [
+        {
+          "name": "Источники",
+          "status": "running",
+          "time": "2026-12-30T07:01:52+00:00",
+          "detail": "",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "failed",
+          "time": "2026-12-30T07:01:54+00:00",
+          "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/run-cz2bb19w/research-1.log.",
+          "label": null
+        },
+        {
+          "name": "Источники",
+          "status": "completed",
+          "time": "2026-12-30T07:04:23+00:00",
+          "detail": "NOAA и Met Office, открыт оригинал каждой страницы.",
+          "label": null
+        },
+        {
+          "name": "Черновик",
+          "status": "completed",
+          "time": "2026-12-30T07:04:23+00:00",
+          "detail": "Текущая сессия агент, скилл article-writing.",
+          "label": null
+        },
+        {
+          "name": "Вычитка",
+          "status": "completed",
+          "time": "2026-12-30T07:04:24+00:00",
+          "detail": "Скилл «Пиши нормально», строгий аудит пройден.",
+          "label": null
+        },
+        {
+          "name": "Редакционная проверка",
+          "status": "completed",
+          "time": "2026-12-30T07:04:24+00:00",
+          "detail": "160 слов, сверено с источниками. Отдельная сессия CLI недоступна.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T07:04:24+00:00",
+          "detail": "160 слов",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "blocked",
+          "time": "2026-12-30T07:06:21+00:00",
+          "detail": "Telegram Web требует авторизации. В Telegram Desktop не удалось подтвердить, что по ID 5255565288 открыт нужный канал или группа. Отправки не было.",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "unknown",
+          "time": "2026-12-30T07:11:24+00:00",
+          "detail": "Дополнение после прогона. Расширение Playwright в Chrome не найдено. Chrome открыл Telegram Web, выполнение JavaScript через AppleScript отключено. Для Telegram Web требовался вход. В открытом Telegram Desktop переход по ID не подтвердил нужный канал или группу.",
+          "label": "Диагностика"
+        },
+        {
+          "name": "Прогон",
+          "status": "partial",
+          "time": "2026-12-30T07:11:24+00:00",
+          "detail": "Статья проверена. Публикация заблокирована, сообщение не отправлялось. Итог в SUMMARY.md.",
+          "label": null
+        },
+        {
+          "name": "Готовность статьи",
+          "status": "ready",
+          "time": "2026-12-30T07:17:33+00:00",
+          "detail": "160 слов",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "running",
+          "time": "2026-12-30T07:19:48+00:00",
+          "detail": "Пользователь подтвердил скриншотом группу Presse-papier и ID 5255565288. Активное окно Telegram Desktop совпало с названием.",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "time": "2026-12-30T07:24:46+00:00",
+          "detail": "SUMMARY.md",
+          "label": null
+        },
+        {
+          "name": "Публикация",
+          "status": "completed",
+          "time": "2026-12-30T07:28:32+00:00",
+          "detail": "SUMMARY.md",
+          "label": null
+        }
+      ],
+      "issue": "",
+      "kind": null,
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/article-workflow/runs/run-cz2bb19w/SUMMARY.md"
+        },
+        {
+          "label": "Журнал этапов",
+          "href": "../workflows/article-workflow/runs/run-cz2bb19w/events.jsonl"
+        },
+        {
+          "label": "Статья",
+          "href": "../workflows/article-workflow/runs/run-cz2bb19w/article.txt"
+        },
+        {
+          "label": "Источники",
+          "href": "../workflows/article-workflow/runs/run-cz2bb19w/sources.json"
+        },
+        {
+          "label": "Подтверждение",
+          "href": "../workflows/article-workflow/runs/run-cz2bb19w/publication.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-cz2bb19w",
+      "workflow": "article-workflow",
+      "workflowName": "Статьи для Telegram",
+      "seconds": 1600
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "failed",
+  "stages": {
+    "planning": "failed",
+    "execution": "not_run",
+    "review": "not_run"
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [],
+  "issue": "Планирование: cmd вернул код 3. Журнал: planning-1.log."
+}

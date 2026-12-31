@@ -1,0 +1,39 @@
+{
+  "title": "01-original.csv → 05-missing-id.csv",
+  "workflow_name": "Сравнение CSV",
+  "kind": "Локальный прогон",
+  "status": "failed",
+  "started": "2026-12-30T09:03:08.663405+00:00",
+  "finished": "2026-12-30T09:03:08.665498+00:00",
+  "issue": "05-missing-id.csv: отсутствует колонка id.",
+  "config": {
+    "before": "~/projects/conveyor/workflows/csv-compare-workflow/data/01-original.csv",
+    "after": "~/projects/conveyor/workflows/csv-compare-workflow/data/05-missing-id.csv",
+    "key": "id"
+  },
+  "artifacts": {
+    "inputs.json": "Проверенные данные",
+    "comparison.json": "Различия",
+    "SUMMARY.md": "Текстовый итог",
+    "events.jsonl": "Журнал этапов"
+  },
+  "stages": [
+    {
+      "name": "Подготовка CSV",
+      "status": "failed",
+      "attempts": 1,
+      "seconds": 0.001
+    },
+    {
+      "name": "Сравнение строк",
+      "status": "not_run",
+      "attempts": 0
+    },
+    {
+      "name": "Проверка результата",
+      "status": "not_run",
+      "attempts": 0
+    }
+  ],
+  "resume": "python3 -B scripts/run.py resume queue-csv-missing-id-001"
+}

@@ -1,0 +1,2 @@
+{"time": "2026-12-30T09:03:08.664611+00:00", "stage": "validate", "status": "running", "detail": "Подготовка CSV"}
+{"time": "2026-12-30T09:03:08.666856+00:00", "stage": "validate", "status": "failed", "detail": "05-missing-id.csv: отсутствует колонка id."}

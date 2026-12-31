@@ -1,0 +1,14 @@
+[
+  {
+    "id": "csv-updated-001",
+    "command": "Сравни CSV data/01-original.csv и data/02-updated.csv по id"
+  },
+  {
+    "id": "csv-missing-id-001",
+    "command": "Сравни CSV data/01-original.csv и data/05-missing-id.csv по id"
+  },
+  {
+    "id": "csv-reordered-001",
+    "command": "Сравни CSV data/01-original.csv и data/03-reordered.csv по id"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "status": "failed",
+  "issue": "Планирование: cmd вернул код 3. Журнал: planning-1.log.",
+  "scenario": "success",
+  "started": "2026-12-31T07:24:07.228797+00:00",
+  "cli": [
+    "cmd",
+    "/c",
+    "exit",
+    "3"
+  ],
+  "stages": {
+    "planning": "failed",
+    "execution": "not_run",
+    "review": "not_run"
+  },
+  "attempts": {
+    "planning": 1,
+    "execution": 0,
+    "review": 0
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [],
+  "interruptions": [],
+  "finished": "2026-12-31T07:24:07.335743+00:00"
+}

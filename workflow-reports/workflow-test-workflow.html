@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Прогоны конвейеров</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4f5f9;
+  --panel: #fff;
+  --surface: #eceef4;
+  --line: #dbdfe8;
+  --ink: #14171f;
+  --quiet: #626a7a;
+  --accent: #ff5a36;
+  --accent-ink: #a93921;
+  --accent-tint: #fff0e9;
+  --good: #087147;
+  --good-tint: #e8f5ef;
+  --bad: #b52923;
+  --bad-tint: #fbecea;
+  --warn: #88510b;
+  --warn-tint: #fff3da;
+  --info: #2f5fa8;
+  --info-tint: #eaf1fc;
+  --shadow: 0 1px 2px rgb(20 23 31 / .05), 0 8px 24px -16px rgb(20 23 31 / .2);
+  --body: "IBM Plex Sans", system-ui, sans-serif;
+  --heading: Manrope, system-ui, sans-serif;
+  --data: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #10131a; --panel: #171b24; --surface: #1e222d; --line: #2c3240;
+    --ink: #eef0f6; --quiet: #a7b0c2; --accent: #ff7a52; --accent-ink: #ffb199; --accent-tint: #35251f;
+    --good: #83dcb1; --good-tint: #20372f; --bad: #ffa299; --bad-tint: #3a272a;
+    --warn: #f4c283; --warn-tint: #382d20; --info: #9ebefd; --info-tint: #23324e;
+    --shadow: 0 1px 2px rgb(0 0 0 / .2);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #10131a; --panel: #171b24; --surface: #1e222d; --line: #2c3240;
+  --ink: #eef0f6; --quiet: #a7b0c2; --accent: #ff7a52; --accent-ink: #ffb199; --accent-tint: #35251f;
+  --good: #83dcb1; --good-tint: #20372f; --bad: #ffa299; --bad-tint: #3a272a;
+  --warn: #f4c283; --warn-tint: #382d20; --info: #9ebefd; --info-tint: #23324e;
+  --shadow: 0 1px 2px rgb(0 0 0 / .2);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 var(--body); }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: var(--heading); text-wrap: balance; }
+a { color: var(--info); text-underline-offset: .2em; }
+a:hover { color: var(--accent-ink); }
+:focus-visible { outline: 2px solid var(--info); outline-offset: 3px; }
+button, select, input { font: inherit; }
+button, select { cursor: pointer; }
+main { width: min(100% - 64px, 1312px); margin-inline: auto; padding: 41px 0 42px; }
+.masthead { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; margin-bottom: 27px; }
+.titleline { display: flex; align-items: center; gap: 13px; }
+.mark { width: 31px; height: 31px; border: 1px solid var(--line); background: var(--panel); border-radius: 8px; position: relative; flex: none; }
+.mark::before, .mark::after { content: ""; position: absolute; left: 7px; height: 3px; border-radius: 2px; background: var(--accent); }
+.mark::before { width: 16px; top: 10px; }
+.mark::after { width: 10px; top: 17px; }
+h1 { font-size: clamp(29px, 4vw, 41px); line-height: 1.16; letter-spacing: -.05em; font-weight: 780; }
+.snapshot { color: var(--quiet); font-size: 13px; margin: 8px 0 0 44px; }
+.control { color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; min-height: 36px; padding: 6px 10px; }
+.theme { margin-top: 5px; max-width: 154px; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
+.stat { border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--panel); padding: 15px 16px; border-radius: 10px; }
+.stat dt { color: var(--quiet); font-size: 13px; }
+.stat dd { margin: 0 0 2px; font: 600 31px/1.22 var(--data); letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.stat.good dd { color: var(--good); }
+.stat.hot dd { color: var(--accent-ink); }
+.panel { border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--panel); border-radius: 11px; }
+.panel + .panel { margin-top: 17px; }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; }
+h2 { font-size: 17px; letter-spacing: -.025em; }
+.attention-body { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 0 16px 14px; }
+.attention-row { min-width: 0; text-align: left; background: var(--bg); padding: 10px 11px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); }
+.attention-row:hover { border-color: var(--accent); }
+.attention-title { display: block; font-weight: 650; margin: 5px 0 3px; }
+.attention-note { display: block; color: var(--quiet); font-size: 12px; overflow-wrap: anywhere; }
+.empty { padding: 15px 16px; color: var(--quiet); }
+.panel-tools { padding: 0 16px 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+.search { min-width: 190px; width: min(260px, 100%); }
+.search::placeholder { color: var(--quiet); opacity: 1; }
+.count { font: 12px var(--data); color: var(--quiet); }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; min-width: 770px; }
+th { font-weight: 600; color: var(--quiet); background: var(--surface); padding: 9px 13px; font-size: 12px; border-block: 1px solid var(--line); }
+td { padding: 11px 13px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+td:first-child, th:first-child { padding-left: 16px; }
+td:last-child, th:last-child { padding-right: 16px; }
+tr:last-child td { border-bottom: 0; }
+.row[data-open="true"] { background: var(--accent-tint); }
+.row:hover { background: var(--bg); }
+.run-title { border: 0; background: transparent; padding: 0; text-align: left; color: var(--ink); font-weight: 650; display: inline-flex; gap: 8px; align-items: baseline; }
+.run-title::before { content: ""; width: 6px; height: 6px; flex: none; border: solid var(--quiet); border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(-45deg); }
+.run-title[aria-expanded="true"]::before { transform: translateY(-2px) rotate(45deg); border-color: var(--accent-ink); }
+.run-title:hover { color: var(--accent-ink); }
+.flow-name { color: var(--quiet); padding-left: 14px; font-size: 12px; }
+.kind { margin-left: 7px; padding-left: 7px; border-left: 1px solid var(--line); white-space: nowrap; }
+.data { color: var(--quiet); font: 12px/1.35 var(--data); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pill { display: inline-flex; align-items: center; gap: 5px; padding: 2px 7px; border-radius: 999px; background: var(--surface); color: var(--quiet); font-size: 11px; font-weight: 630; line-height: 1.55; white-space: nowrap; }
+.pill::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.completed { --state: var(--good); --state-bg: var(--good-tint); }
+.failed { --state: var(--bad); --state-bg: var(--bad-tint); }
+.blocked, .interrupted, .partial { --state: var(--warn); --state-bg: var(--warn-tint); }
+.running, .ready { --state: var(--info); --state-bg: var(--info-tint); }
+.pill { color: var(--state, var(--quiet)); background: var(--state-bg, var(--surface)); }
+.progress-line { display: flex; gap: 3px; margin-bottom: 3px; }
+.progress-bit { width: 12px; height: 4px; background: var(--state, var(--line)); border-radius: 2px; }
+.stage-last { font-size: 12px; color: var(--quiet); }
+.detail td { background: var(--bg); padding: 15px 16px 16px 31px; }
+.detail-grid { display: grid; grid-template-columns: minmax(250px, 1fr) minmax(270px, 1fr); gap: 15px 23px; }
+.detail h3 { font-size: 13px; margin-bottom: 6px; }
+.detail-warn { padding: 8px 10px; border-radius: 7px; background: var(--warn-tint); color: var(--warn); margin-bottom: 9px; overflow-wrap: anywhere; }
+.stage-list, .timeline { list-style: none; padding: 0; margin: 0; }
+.stage-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 3px 8px; padding: 5px 0; border-top: 1px solid var(--line); }
+.stage-line:first-child { border-top: 0; }
+.stage-name { font-weight: 600; }
+.stage-meta { font-size: 11px; color: var(--quiet); font-family: var(--data); }
+.file-links { display: flex; flex-wrap: wrap; gap: 5px 12px; margin-bottom: 8px; }
+.resume { display: block; font: 12px/1.55 var(--data); white-space: pre-wrap; overflow-wrap: anywhere; padding: 7px 8px; margin-top: 6px; background: var(--surface); border-radius: 6px; }
+.timeline-toggle { cursor: pointer; color: var(--quiet); font-size: 12px; margin-top: 9px; }
+.timeline { padding-top: 4px; }
+.event { display: flex; gap: 8px; align-items: baseline; padding: 3px 0; font-size: 12px; }
+.event .data { flex: 0 0 52px; }
+.event-note { overflow-wrap: anywhere; }
+.run-id { margin-top: 7px; color: var(--quiet); font: 11px var(--data); overflow-wrap: anywhere; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 760px) {
+  main { width: calc(100% - 28px); padding-top: 22px; }
+  .masthead { gap: 9px; margin-bottom: 18px; }
+  .mark { display: none; }
+  .snapshot { margin-left: 0; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 13px; }
+  .stat { padding: 10px; }
+  .stat dd { font-size: 24px; }
+  .attention-body { grid-template-columns: 1fr; }
+  .panel + .panel { margin-top: 12px; }
+  .detail-grid { max-width: calc(100vw - 76px); grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+<main>
+<header class="masthead">
+  <div>
+    <div class="titleline"><span class="mark" aria-hidden="true"></span><h1>Прогоны конвейеров</h1></div>
+    <p class="snapshot" id="snapshot"></p>
+  </div>
+  <select id="theme" class="control theme" aria-label="Тема оформления">
+    <option value="system">Тема системы</option>
+    <option value="light">Светлая</option>
+    <option value="dark">Тёмная</option>
+  </select>
+</header>
+<section class="stats" aria-label="Сводка по прогонам">
+  <dl class="stat"><dd id="total">0</dd><dt>Всего прогонов</dt></dl>
+  <dl class="stat good"><dd id="success">0</dd><dt>Выполнено</dt></dl>
+  <dl class="stat hot"><dd id="attention-count">0</dd><dt>Требуют внимания</dt></dl>
+  <dl class="stat"><dd id="open-count">0</dd><dt>Открытые</dt></dl>
+</section>
+<section class="panel" id="attention-panel" hidden>
+  <div class="panel-head"><h2>Что требует внимания</h2></div>
+  <div class="attention-body" id="attention"></div>
+</section>
+<section class="panel">
+  <div class="panel-head"><h2>История запусков</h2><span class="count" id="count" aria-live="polite"></span></div>
+  <div class="panel-tools">
+    <input id="search" class="control search" type="search" aria-label="Поиск по задаче или номеру прогона" placeholder="Поиск по задаче или ID">
+    <select id="workflow" class="control" aria-label="Конвейер"><option value="">Все конвейеры</option></select>
+    <select id="status" class="control" aria-label="Итог прогона"><option value="">Все статусы</option></select>
+    <select id="period" class="control" aria-label="Период запуска">
+      <option value="">За всё время</option><option value="7">За 7 дней</option><option value="30">За 30 дней</option>
+    </select>
+  </div>
+  <div class="table-scroll" id="table-scroll">
+    <table aria-label="Список прогонов">
+      <thead><tr><th scope="col">Задача</th><th scope="col">Начало</th><th scope="col">Итог</th><th scope="col">Этапы</th><th scope="col" title="Время от начала до итога по журналу">Длительность</th></tr></thead>
+      <tbody id="history"></tbody>
+    </table>
+  </div>
+  <p class="empty" id="empty" hidden>По этим фильтрам прогонов нет.</p>
+</section>
+</main>
+<script type="application/json" id="report-data">{
+  "generated": "2026-12-31T07:25:36.859686+00:00",
+  "schema": 1,
+  "runs": [
+    {
+      "title": "Нормализовать список имён · Обрыв связи",
+      "status": "completed",
+      "started": "2026-12-31T07:25:34.320959+00:00",
+      "finished": "2026-12-31T07:25:36.555822+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Проверка",
+          "status": "completed",
+          "attempts": 2
+        }
+      ],
+      "issue": "",
+      "timeline": [
+        {
+          "name": "Проверка",
+          "status": "interrupted",
+          "detail": "Учебный обрыв связи с сервисом эталонных данных.",
+          "time": null
+        }
+      ],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-oozg79ui/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-oozg79ui/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-oozg79ui/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-oozg79ui",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA",
+      "seconds": 2
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "failed",
+      "started": "2026-12-31T07:24:07.228797+00:00",
+      "finished": "2026-12-31T07:24:07.335743+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "issue": "Планирование: cmd вернул код 3. Журнал: planning-1.log.",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-j50tcj3k/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-j50tcj3k/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-j50tcj3k/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-j50tcj3k",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA",
+      "seconds": 0
+    },
+    {
+      "title": "Нормализовать список имён · Расхождение",
+      "status": "failed",
+      "started": "2026-12-31T07:24:06.586254+00:00",
+      "finished": "2026-12-31T07:24:06.795734+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Проверка",
+          "status": "failed",
+          "attempts": 1
+        }
+      ],
+      "issue": "Проверка: Не пройдены сценарии: spaces",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-kyjk6d4y/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-kyjk6d4y/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-kyjk6d4y/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-kyjk6d4y",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA",
+      "seconds": 0
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "completed",
+      "started": "2026-12-31T07:24:05.914626+00:00",
+      "finished": "2026-12-31T07:24:06.130782+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Проверка",
+          "status": "completed",
+          "attempts": 1
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-d98zewcu/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-d98zewcu/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-d98zewcu/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-d98zewcu",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA",
+      "seconds": 0
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "running",
+      "started": "2026-12-31T07:23:56.733491+00:00",
+      "finished": null,
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Выполнение",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-cznfkjhu/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-cznfkjhu",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Расхождение",
+      "status": "running",
+      "started": "2026-12-31T07:23:56.521035+00:00",
+      "finished": null,
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Выполнение",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-643xm2t7/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-643xm2t7",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "running",
+      "started": "2026-12-31T07:23:56.279355+00:00",
+      "finished": null,
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Выполнение",
+          "status": "not_run",
+          "attempts": 0
+        },
+        {
+          "name": "Проверка",
+          "status": "not_run",
+          "attempts": 0
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-hje8c9ga/checkpoint.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-hje8c9ga",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Обрыв связи",
+      "status": "blocked",
+      "started": "2026-12-31T06:57:28.039100+00:00",
+      "finished": "2026-12-29T14:35:25+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Проверка",
+          "status": "blocked",
+          "attempts": null
+        }
+      ],
+      "issue": "Учебная имитация внешнего блокера: сервис эталонных данных недоступен. Повторить проверку после восстановления.",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-cy_bk66l/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-cy_bk66l/summary.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-cy_bk66l",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Обычный прогон",
+      "status": "completed",
+      "started": "2026-12-31T06:57:28.039100+00:00",
+      "finished": "2026-12-29T14:35:25+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Проверка",
+          "status": "completed",
+          "attempts": null
+        }
+      ],
+      "issue": "",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-mm9v_uuc/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-mm9v_uuc/summary.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-mm9v_uuc",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Расхождение",
+      "status": "failed",
+      "started": "2026-12-31T06:57:28.039100+00:00",
+      "finished": "2026-12-29T14:35:25+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": null
+        },
+        {
+          "name": "Проверка",
+          "status": "failed",
+          "attempts": null
+        }
+      ],
+      "issue": "Проверка: Не пройдены сценарии: spaces",
+      "timeline": [],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-udoc28mg/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-udoc28mg/summary.json"
+        }
+      ],
+      "resume": null,
+      "id": "run-udoc28mg",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    },
+    {
+      "title": "Нормализовать список имён · Обрыв связи",
+      "status": "interrupted",
+      "started": "2026-12-31T06:57:28.037087+00:00",
+      "finished": "2026-12-29T14:46:27+00:00",
+      "stages": [
+        {
+          "name": "Планирование",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Выполнение",
+          "status": "completed",
+          "attempts": 1
+        },
+        {
+          "name": "Проверка",
+          "status": "interrupted",
+          "attempts": 1
+        }
+      ],
+      "issue": "Проверка: Учебный обрыв связи с сервисом эталонных данных.",
+      "timeline": [
+        {
+          "name": "Проверка",
+          "status": "interrupted",
+          "detail": "Учебный обрыв связи с сервисом эталонных данных.",
+          "time": null
+        }
+      ],
+      "kind": "Учебный пример",
+      "links": [
+        {
+          "label": "Итог",
+          "href": "../workflows/test-workflow/runs/run-qc1t7cot/SUMMARY.md"
+        },
+        {
+          "label": "Статусы",
+          "href": "../workflows/test-workflow/runs/run-qc1t7cot/summary.json"
+        },
+        {
+          "label": "Контрольная точка",
+          "href": "../workflows/test-workflow/runs/run-qc1t7cot/checkpoint.json"
+        }
+      ],
+      "resume": "python3 -B workflows/test-workflow/scripts/run.py --resume workflows/test-workflow/runs/run-qc1t7cot",
+      "id": "run-qc1t7cot",
+      "workflow": "test-workflow",
+      "workflowName": "Учебный QA"
+    }
+  ],
+  "workflowName": "Учебный QA"
+}</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("report-data").textContent);
+const labels = {
+  completed: "Выполнено", failed: "Ошибка", blocked: "Заблокирован",
+  interrupted: "Прерван", partial: "Частично", running: "Начат",
+  pending: "Ожидает", ready: "Готов к продолжению", unknown: "Статус не указан",
+  not_run: "Ожидает"
+};
+const needsAttention = new Set(["failed", "blocked", "interrupted", "partial"]);
+const openStates = new Set(["running", "pending", "ready"]);
+const get = id => document.getElementById(id);
+const observedDate = new Intl.DateTimeFormat("ru-RU", {
+  day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Minsk"
+});
+const observedTime = new Intl.DateTimeFormat("ru-RU", {
+  hour: "2-digit", minute: "2-digit", timeZone: "Europe/Minsk"
+});
+const expanded = new Set();
+const registry = new Map(data.runs.map(run => [run.workflow, run.workflowName]));
+const workflowSelect = get("workflow");
+const statusSelect = get("status");
+if (data.workflowName) {
+  document.title = data.workflowName + " · Прогоны";
+  document.querySelector("h1").textContent = data.workflowName;
+  workflowSelect.hidden = true;
+}
+for (const [value, name] of registry) workflowSelect.add(new Option(name, value));
+for (const [value, name] of Object.entries(labels)) {
+  if (value !== "not_run") statusSelect.add(new Option(name, value));
+}
+
+function node(tag, className = "", text) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text !== undefined) element.textContent = text;
+  return element;
+}
+function pill(state) {
+  return node("span", "pill " + (labels[state] ? state : "unknown"), labels[state] || labels.unknown);
+}
+function formatDate(value, formatter = observedDate) {
+  return value && Number.isFinite(Date.parse(value)) ? formatter.format(new Date(value)) : "—";
+}
+function duration(value) {
+  if (!Number.isFinite(value) || value < 0) return "—";
+  if (value < 1) return value ? "< 1 с" : "0 с";
+  if (value < 60) return Math.round(value) + " с";
+  const minutes = Math.round(value / 60);
+  return minutes < 60 ? minutes + " мин" : `${Math.floor(minutes / 60)} ч ${minutes % 60} мин`;
+}
+function getKey(run) { return run.workflow + "/" + run.id; }
+
+function detailRow(run, id) {
+  const row = node("tr", "detail");
+  row.id = id;
+  row.hidden = !expanded.has(getKey(run));
+  const cell = node("td");
+  cell.colSpan = 5;
+  const grid = node("div", "detail-grid");
+  const stages = node("section");
+  stages.append(node("h3", "", "Этапы"));
+  const list = node("ol", "stage-list");
+  for (const stage of run.stages) {
+    const item = node("li", "stage-line");
+    const status = pill(stage.status);
+    item.append(node("span", "stage-name", stage.name), status);
+    const meta = [];
+    if (Number.isFinite(stage.attempts) && stage.attempts) meta.push(`Попыток: ${stage.attempts}`);
+    if (Number.isFinite(stage.seconds)) meta.push(duration(stage.seconds));
+    if (meta.length) item.append(node("span", "stage-meta", meta.join(" · ")));
+    list.append(item);
+  }
+  stages.append(run.stages.length ? list : node("p", "count", "Этапы отсутствуют в записи прогона."));
+  const artifacts = node("section");
+  if (run.issue) artifacts.append(node("div", "detail-warn", run.issue));
+  artifacts.append(node("h3", "", "Файлы прогона"));
+  const files = node("div", "file-links");
+  for (const source of run.links) {
+    const a = node("a", "", source.label);
+    a.href = source.href;
+    files.append(a);
+  }
+  artifacts.append(run.links.length ? files : node("p", "count", "Файлы пока отсутствуют."));
+  if (run.resume) artifacts.append(node("h3", "", "Как продолжить"), node("code", "resume", run.resume));
+  artifacts.append(node("p", "run-id", run.id));
+  grid.append(stages, artifacts);
+  cell.append(grid);
+  if (run.timeline.length) {
+    const timeline = node("details", "timeline-toggle");
+    timeline.append(node("summary", "", "События · " + run.timeline.length));
+    const list = node("ol", "timeline");
+    for (const event of run.timeline) {
+      const row = node("li", "event");
+      row.append(node("time", "data", formatDate(event.time, observedTime)),
+        pill(event.status), node("span", "event-note",
+          [event.name, event.label, event.detail].filter(Boolean).join(" · ")));
+      list.append(row);
+    }
+    timeline.append(list);
+    cell.append(timeline);
+  }
+  row.append(cell);
+  return row;
+}
+
+function render() {
+  const query = get("search").value.trim().toLocaleLowerCase("ru");
+  const days = Number(get("period").value);
+  const then = Date.now() - days * 86400000;
+  const base = data.runs.filter(run =>
+    (!workflowSelect.value || run.workflow === workflowSelect.value) &&
+    (!days || Date.parse(run.started) >= then) &&
+    (!query || [run.title, run.id, run.workflowName].some(value => value.toLocaleLowerCase("ru").includes(query)))
+  );
+  const filtered = base.filter(run => !statusSelect.value || run.status === statusSelect.value);
+  const attention = filtered.filter(run => needsAttention.has(run.status));
+  get("total").textContent = filtered.length;
+  get("success").textContent = filtered.filter(run => run.status === "completed").length;
+  get("attention-count").textContent = attention.length;
+  get("open-count").textContent = filtered.filter(run => openStates.has(run.status)).length;
+  get("count").textContent = `${filtered.length} из ${data.runs.length}`;
+  get("empty").hidden = filtered.length > 0;
+  get("table-scroll").hidden = filtered.length === 0;
+  get("attention-panel").hidden = attention.length === 0;
+
+  const table = document.createDocumentFragment();
+  const buttons = new Map();
+  for (const [index, run] of filtered.entries()) {
+    const row = node("tr", "row");
+    const id = "run-detail-" + index;
+    const details = detailRow(run, id);
+    const key = getKey(run);
+    const title = node("td");
+    const button = node("button", "run-title", run.title);
+    button.type = "button";
+    button.setAttribute("aria-controls", id);
+    button.setAttribute("aria-expanded", String(!details.hidden));
+    button.onclick = () => {
+      details.hidden = !details.hidden;
+      row.dataset.open = String(!details.hidden);
+      button.setAttribute("aria-expanded", String(!details.hidden));
+      if (details.hidden) expanded.delete(key);
+      else expanded.add(key);
+    };
+    buttons.set(key, button);
+    row.dataset.open = String(!details.hidden);
+    const flow = node("div", "flow-name", run.workflowName);
+    if (run.kind) flow.append(node("span", "kind", run.kind));
+    title.append(button, flow);
+    const when = node("td", "data", formatDate(run.started));
+    if (run.finished) when.title = "Завершение · " + formatDate(run.finished);
+    const result = node("td"); result.append(pill(run.status));
+    const progress = node("td");
+    const finishedStages = run.stages.filter(stage => stage.status === "completed");
+    const label = finishedStages.at(-1)?.name ?? "—";
+    if (run.stages.length) {
+      const bar = node("div", "progress-line");
+      bar.setAttribute("role", "img");
+      bar.setAttribute("aria-label", `Этапов пройдено: ${finishedStages.length} из ${run.stages.length}`);
+      for (const step of run.stages) {
+        const bit = node("span", "progress-bit " + step.status);
+        bit.title = step.name + " · " + (labels[step.status] || labels.unknown);
+        bar.append(bit);
+      }
+      progress.append(bar);
+    }
+    progress.append(node("div", "stage-last", label));
+    row.append(title, when, result, progress, node("td", "data", duration(run.seconds)));
+    table.append(row, details);
+  }
+  get("history").replaceChildren(table);
+  const cards = attention.slice(0, 3).map(run => {
+    const button = node("button", "attention-row");
+    button.type = "button";
+    button.append(pill(run.status), node("span", "attention-title", run.title));
+    if (run.issue) button.append(node("span", "attention-note", run.issue));
+    button.onclick = () => {
+      const target = buttons.get(getKey(run));
+      if (target.getAttribute("aria-expanded") !== "true") target.click();
+      target.scrollIntoView({block: "center"});
+      target.focus({preventScroll: true});
+    };
+    return button;
+  });
+  get("attention").replaceChildren(...cards);
+}
+
+const theme = get("theme");
+try { theme.value = localStorage.getItem("workflow-reports-theme") || "system"; } catch {}
+function setTheme() {
+  if (theme.value === "light" || theme.value === "dark") document.documentElement.dataset.theme = theme.value;
+  else delete document.documentElement.dataset.theme;
+  try { localStorage.setItem("workflow-reports-theme", theme.value); } catch {}
+}
+theme.addEventListener("change", setTheme);
+setTheme();
+get("snapshot").textContent = "Обновлено " + formatDate(data.generated) + " · Минск";
+get("search").addEventListener("input", render);
+for (const filter of [workflowSelect, statusSelect, get("period")]) filter.addEventListener("change", render);
+render();
+</script>
+</body>
+</html>

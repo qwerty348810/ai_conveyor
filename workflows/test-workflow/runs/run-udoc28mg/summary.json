@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "stages": {
+    "planning": "passed",
+    "execution": "passed",
+    "review": "failed"
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [
+    "duplicates",
+    "empty"
+  ],
+  "issue": "Проверка: Не пройдены сценарии: spaces"
+}

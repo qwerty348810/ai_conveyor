@@ -1,0 +1,15 @@
+{"time": "2026-12-30T11:59:42+00:00", "stage": "article", "status": "ready_for_session", "detail": "Подготовка в текущей сессии агент."}
+{"time": "2026-12-30T11:59:43+00:00", "stage": "research", "status": "blocked", "detail": "Подготовь sources.json."}
+{"time": "2026-12-30T11:59:43+00:00", "stage": "draft", "status": "blocked", "detail": "Подготовь sources.json."}
+{"time": "2026-12-30T12:00:11+00:00", "stage": "research", "status": "started", "detail": "Подготовлены входы: research-input.json."}
+{"time": "2026-12-30T12:00:14+00:00", "stage": "research", "status": "completed", "detail": "Повторно открыты источники NASA и NOAA. Факты сохранены."}
+{"time": "2026-12-30T12:00:14+00:00", "stage": "draft", "status": "started", "detail": "Подготовлены входы: draft-input.json."}
+{"time": "2026-12-30T12:00:14+00:00", "stage": "draft", "status": "completed", "detail": "Пилотный черновик с намеренным превышением лимита: 210 слов."}
+{"time": "2026-12-30T12:00:14+00:00", "stage": "edit", "status": "started", "detail": "Подготовлены входы: edit-input.json."}
+{"time": "2026-12-30T12:00:15+00:00", "stage": "review", "status": "revision_required", "detail": "Объём. Длина статьи 210 слов. Требуется 150–200. Скорректируй объём и сохрани новый candidate.txt."}
+{"time": "2026-12-30T12:00:16+00:00", "stage": "edit", "status": "started", "detail": "Подготовлены входы: edit-input.json."}
+{"time": "2026-12-30T12:00:39+00:00", "stage": "edit", "status": "completed", "detail": "Убрано повторяющееся объяснение в последнем абзаце. 156 слов."}
+{"time": "2026-12-30T12:00:40+00:00", "stage": "review", "status": "started", "detail": "Подготовлены входы: review-input.json."}
+{"time": "2026-12-30T12:00:40+00:00", "stage": "review", "status": "completed", "detail": "Попытка 2. NASA подтверждает роль притяжения, NOAA — экваториальное утолщение и неровности. После удаления повтора связь между причинами и формой Земли сохранена. 156 слов, строгий языковой аудит пройден."}
+{"time": "2026-12-30T12:00:41+00:00", "stage": "article", "status": "ready", "detail": "156 слов"}
+{"time": "2026-12-30T12:00:42+00:00", "stage": "run", "status": "completed", "detail": "Пилот проверки и возврата завершён. Публикация не входила в этот прогон."}

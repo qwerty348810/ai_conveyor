@@ -1,0 +1,29 @@
+{
+  "status": "interrupted",
+  "issue": "Проверка: Учебный обрыв связи с сервисом эталонных данных.",
+  "scenario": "blocked",
+  "codex": false,
+  "stages": {
+    "planning": "passed",
+    "execution": "passed",
+    "review": "interrupted"
+  },
+  "attempts": {
+    "planning": 1,
+    "execution": 1,
+    "review": 1
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [],
+  "interruptions": [
+    {
+      "stage": "review",
+      "attempt": 1,
+      "reason": "Учебный обрыв связи с сервисом эталонных данных."
+    }
+  ]
+}

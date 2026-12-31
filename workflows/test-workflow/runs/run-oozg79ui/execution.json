@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "id": "spaces",
+      "output": [
+        "Анна",
+        "Илья"
+      ]
+    },
+    {
+      "id": "duplicates",
+      "output": [
+        "Анна",
+        "Илья",
+        "анна"
+      ]
+    },
+    {
+      "id": "empty",
+      "output": []
+    }
+  ]
+}

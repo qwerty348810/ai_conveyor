@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "spaces",
+      "passed": false
+    },
+    {
+      "id": "duplicates",
+      "passed": true
+    },
+    {
+      "id": "empty",
+      "passed": true
+    }
+  ]
+}

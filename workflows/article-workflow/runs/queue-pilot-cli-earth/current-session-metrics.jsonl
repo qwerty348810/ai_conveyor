@@ -1,0 +1,5 @@
+{"stage": "research", "mode": "preselected_sources_reopened", "inputs": ["topic.txt", "../queue-article-earth-shape-001/sources.json"], "input_bytes": 1181, "duration_seconds": 1.764, "retries": 0, "usage": null, "output": "research-check.json"}
+{"stage": "draft", "mode": "reuse", "inputs": ["topic.txt", "../queue-article-earth-shape-001/draft.txt"], "input_bytes": 2100, "duration_seconds": 0.002, "retries": 0, "usage": null, "output": "draft.txt"}
+{"stage": "edit", "mode": "style_audit", "inputs": ["draft.txt", "skills/articles/pishi-normalno/SKILL.md"], "input_bytes": 30401, "duration_seconds": 0.271, "retries": 0, "usage": null, "output": "candidate.txt, audit.log"}
+{"stage": "review", "mode": "save_and_validate_review", "inputs": ["sources.json", "candidate.txt"], "input_bytes": 3203, "duration_seconds": 0.002, "retries": 0, "usage": null, "output": "review.json, article.txt"}
+{"stage": "telegram_history", "mode": "read_only_existing_message", "inputs": ["article.txt", "../queue-article-earth-shape-001/sending.json", "Telegram Desktop history"], "input_bytes": 2196, "duration_seconds": 0.293, "retries": 0, "usage": null, "output": "publication-check.json"}

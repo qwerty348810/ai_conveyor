@@ -1,0 +1,14 @@
+{"time": "2026-12-30T07:54:19+00:00", "stage": "research", "status": "started", "detail": ""}
+{"time": "2026-12-30T07:54:21+00:00", "stage": "article", "status": "failed", "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/queue-pilot-cli-earth/research-1.log."}
+{"time": "2026-12-30T08:00:08+00:00", "stage": "article", "status": "ready_for_session", "detail": "Подготовка в текущей сессии агент."}
+{"time": "2026-12-30T08:00:57+00:00", "stage": "article", "status": "ready_for_session", "detail": "Подготовка в текущей сессии агент."}
+{"time": "2026-12-30T08:05:22+00:00", "stage": "research", "status": "started", "detail": "Повторное открытие сохранённых первоисточников."}
+{"time": "2026-12-30T08:05:24+00:00", "stage": "research", "status": "completed", "detail": "Открыты NASA и NOAA. Сохранённые факты сверены с обеими страницами."}
+{"time": "2026-12-30T08:05:51+00:00", "stage": "article", "status": "ready_for_session", "detail": "Подготовка в текущей сессии агент."}
+{"time": "2026-12-30T08:05:51+00:00", "stage": "draft", "status": "reused", "detail": "Восстановлен черновик пакетного прогона, написанный по article-writing."}
+{"time": "2026-12-30T08:05:51+00:00", "stage": "edit", "status": "completed", "detail": "Вычитка по pishi-normalno. Строгий аудит прошёл, 156 слов."}
+{"time": "2026-12-30T08:05:51+00:00", "stage": "review", "status": "completed", "detail": "Проверены факты, связность, соответствие теме и объём."}
+{"time": "2026-12-30T08:05:51+00:00", "stage": "article", "status": "ready", "detail": "156 слов"}
+{"time": "2026-12-30T08:06:21+00:00", "stage": "telegram_history", "status": "started", "detail": "Чтение уже отправленной статьи из истории группы."}
+{"time": "2026-12-30T08:06:21+00:00", "stage": "telegram_history", "status": "verified", "detail": "Точный текст найден в «Presse-papier». Статус: Отправлено в 10:39."}
+{"time": "2026-12-30T08:07:24+00:00", "stage": "article", "status": "ready", "detail": "156 слов"}

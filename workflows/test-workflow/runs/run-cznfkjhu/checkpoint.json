@@ -1,0 +1,29 @@
+{
+  "status": "running",
+  "issue": null,
+  "scenario": "success",
+  "started": "2026-12-31T07:23:56.733491+00:00",
+  "cli": [
+    "cmd",
+    "/c",
+    "exit",
+    "3"
+  ],
+  "stages": {
+    "planning": "not_run",
+    "execution": "not_run",
+    "review": "not_run"
+  },
+  "attempts": {
+    "planning": 0,
+    "execution": 0,
+    "review": 0
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [],
+  "interruptions": []
+}

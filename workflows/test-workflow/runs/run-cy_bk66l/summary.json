@@ -1,0 +1,15 @@
+{
+  "status": "blocked",
+  "stages": {
+    "planning": "passed",
+    "execution": "passed",
+    "review": "blocked"
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [],
+  "issue": "Учебная имитация внешнего блокера: сервис эталонных данных недоступен. Повторить проверку после восстановления."
+}

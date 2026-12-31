@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "issue": null,
+  "scenario": "blocked",
+  "started": "2026-12-31T07:25:34.320959+00:00",
+  "cli": null,
+  "stages": {
+    "planning": "passed",
+    "execution": "passed",
+    "review": "passed"
+  },
+  "attempts": {
+    "planning": 1,
+    "execution": 1,
+    "review": 2
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "interruptions": [
+    {
+      "stage": "review",
+      "attempt": 1,
+      "reason": "Учебный обрыв связи с сервисом эталонных данных."
+    }
+  ],
+  "finished": "2026-12-31T07:25:36.555822+00:00"
+}

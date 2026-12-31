@@ -1,0 +1,22 @@
+[
+  {
+    "id": "article-earth-shape-001",
+    "workflow": "article-workflow",
+    "command": "Опубликуй статью на тему Почему Земля круглая"
+  },
+  {
+    "id": "article-cat-tail-001",
+    "workflow": "article-workflow",
+    "command": "Опубликуй статью на тему Зачем кошке хвост"
+  },
+  {
+    "id": "article-nodejs-001",
+    "workflow": "article-workflow",
+    "command": "Опубликуй статью на тему Что такое Node.js"
+  },
+  {
+    "id": "article-mars-life-001",
+    "workflow": "article-workflow",
+    "command": "Опубликуй статью на тему Есть ли жизнь на Марсе"
+  }
+]

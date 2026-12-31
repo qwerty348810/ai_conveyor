@@ -1,0 +1,9 @@
+{"time": "2026-12-30T07:40:37+00:00", "stage": "research", "status": "started", "detail": ""}
+{"time": "2026-12-30T07:40:39+00:00", "stage": "article", "status": "failed", "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/queue-article-nodejs-001/research-1.log."}
+{"time": "2026-12-30T07:40:57+00:00", "stage": "research", "status": "fallback_completed", "detail": "Открыты и прочитаны 2 источника, адреса и факты в sources.json."}
+{"time": "2026-12-30T07:40:57+00:00", "stage": "draft", "status": "fallback_completed", "detail": "Текущая сессия агент, скилл article-writing."}
+{"time": "2026-12-30T07:40:57+00:00", "stage": "edit", "status": "fallback_completed", "detail": "Скилл «Пиши нормально», строгий языковой аудит пройден."}
+{"time": "2026-12-30T07:40:57+00:00", "stage": "review", "status": "fallback_completed", "detail": "157 слов, факты сверены с источниками. Отдельная сессия CLI недоступна."}
+{"time": "2026-12-30T07:40:57+00:00", "stage": "article", "status": "ready", "detail": "157 слов"}
+{"time": "2026-12-30T07:40:57+00:00", "stage": "telegram", "status": "started", "detail": "Открываем подтверждённую группу Presse-papier в Telegram Desktop."}
+{"time": "2026-12-30T07:40:59+00:00", "stage": "telegram", "status": "verified", "detail": "SUMMARY.md"}

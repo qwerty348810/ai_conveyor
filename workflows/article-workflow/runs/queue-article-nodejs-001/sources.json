@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+    "title": "Node.js — Introduction to Node.js",
+    "reason": "Официальная документация объясняет назначение среды, движок V8 и асинхронный ввод-вывод.",
+    "facts": "Node.js выполняет JavaScript вне браузера на движке V8. Стандартная библиотека включает асинхронный ввод-вывод и позволяет написать HTTP-сервер. Сервер может обрабатывать другие запросы в ожидании завершения ввода-вывода."
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/Introduction",
+    "title": "MDN — Express/Node introduction",
+    "reason": "Независимое руководство объясняет отличие доступных API и задачи серверного приложения.",
+    "facts": "Node.js работает на компьютере или сервере и предоставляет HTTP и доступ к файловой системе. Браузерные API в этой среде недоступны. Express является веб-фреймворком, работающим на Node.js."
+  }
+]

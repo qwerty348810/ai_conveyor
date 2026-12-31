@@ -1,0 +1,140 @@
+{
+  "mode": "Локальная проверка. Ответы агент CLI и значения токенов тестовые.",
+  "resume": "Источники и черновик сохранены, вычитка возобновилась со второй попытки.",
+  "recovered_article_words": 156,
+  "stages": [
+    {
+      "stage": "research",
+      "attempt": 1,
+      "retries": 0,
+      "inputs": [
+        "topic.txt"
+      ],
+      "skill": null,
+      "web_search": true,
+      "prompt_bytes": 845,
+      "log": "research-1.log",
+      "status": "response_received",
+      "exit_code": 0,
+      "duration_seconds": 0.651,
+      "usage": {
+        "input_tokens": 100,
+        "cached_input_tokens": 25,
+        "output_tokens": 30
+      }
+    },
+    {
+      "stage": "draft",
+      "attempt": 1,
+      "retries": 0,
+      "inputs": [
+        "topic.txt",
+        "sources.json"
+      ],
+      "skill": "skills/articles/article-writing/SKILL.md",
+      "web_search": false,
+      "prompt_bytes": 4466,
+      "log": "draft-1.log",
+      "status": "response_received",
+      "exit_code": 0,
+      "duration_seconds": 0.129,
+      "usage": {
+        "input_tokens": 100,
+        "cached_input_tokens": 25,
+        "output_tokens": 30
+      }
+    },
+    {
+      "stage": "edit",
+      "attempt": 1,
+      "retries": 0,
+      "inputs": [
+        "topic.txt",
+        "sources.json",
+        "draft.txt"
+      ],
+      "skill": "skills/articles/pishi-normalno/SKILL.md",
+      "web_search": false,
+      "prompt_bytes": 31960,
+      "log": "edit-1.log",
+      "status": "failed",
+      "exit_code": 2,
+      "duration_seconds": 0.159,
+      "usage": null
+    },
+    {
+      "stage": "edit",
+      "attempt": 2,
+      "retries": 1,
+      "inputs": [
+        "topic.txt",
+        "sources.json",
+        "draft.txt"
+      ],
+      "skill": "skills/articles/pishi-normalno/SKILL.md",
+      "web_search": false,
+      "prompt_bytes": 31960,
+      "log": "edit-2.log",
+      "status": "response_received",
+      "exit_code": 0,
+      "duration_seconds": 0.131,
+      "usage": {
+        "input_tokens": 100,
+        "cached_input_tokens": 25,
+        "output_tokens": 30
+      }
+    },
+    {
+      "stage": "review",
+      "attempt": 1,
+      "retries": 0,
+      "inputs": [
+        "topic.txt",
+        "sources.json",
+        "candidate.txt"
+      ],
+      "skill": null,
+      "web_search": false,
+      "prompt_bytes": 4040,
+      "log": "review-1.log",
+      "status": "response_received",
+      "exit_code": 0,
+      "duration_seconds": 0.129,
+      "usage": {
+        "input_tokens": 100,
+        "cached_input_tokens": 25,
+        "output_tokens": 30
+      }
+    }
+  ],
+  "publication": "Перепроверено сохранённое подтверждение из истории, отправка не вызывалась.",
+  "queue": [
+    {
+      "time": "2026-12-30T07:55:10+00:00",
+      "id": "interrupted",
+      "workflow": "runner",
+      "command": "Первый этап",
+      "status": "completed",
+      "detail": "Возобновлено",
+      "evidence": "runner/SUMMARY.md"
+    },
+    {
+      "time": "2026-12-30T07:55:10+00:00",
+      "id": "blocked",
+      "workflow": "missing-workflow",
+      "command": "Проверка пропуска сбоя",
+      "status": "blocked",
+      "detail": "В папке missing-workflow нужны README.md и AGENTS.md.",
+      "evidence": ""
+    },
+    {
+      "time": "2026-12-30T07:55:10+00:00",
+      "id": "finished",
+      "workflow": "runner",
+      "command": "Следующая задача",
+      "status": "completed",
+      "detail": "Выполнено после сбоя",
+      "evidence": "runner/SUMMARY.md"
+    }
+  ]
+}

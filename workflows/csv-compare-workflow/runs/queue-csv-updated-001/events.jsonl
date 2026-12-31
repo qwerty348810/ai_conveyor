@@ -1,0 +1,6 @@
+{"time": "2026-12-30T09:02:59.936275+00:00", "stage": "validate", "status": "running", "detail": "Подготовка CSV"}
+{"time": "2026-12-30T09:02:59.938095+00:00", "stage": "validate", "status": "completed", "detail": "Подготовка CSV"}
+{"time": "2026-12-30T09:02:59.938610+00:00", "stage": "compare", "status": "running", "detail": "Сравнение строк"}
+{"time": "2026-12-30T09:02:59.939623+00:00", "stage": "compare", "status": "completed", "detail": "Сравнение строк"}
+{"time": "2026-12-30T09:02:59.940164+00:00", "stage": "verify", "status": "running", "detail": "Проверка результата"}
+{"time": "2026-12-30T09:02:59.943300+00:00", "stage": "verify", "status": "completed", "detail": "Проверка результата"}

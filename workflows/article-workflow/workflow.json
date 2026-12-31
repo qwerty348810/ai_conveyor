@@ -1,0 +1,9 @@
+{
+  "telegram_chat_name": "Presse-papier",
+  "telegram_chat_id": "5255565288",
+  "min_words": 150,
+  "max_words": 200,
+  "draft_skill": "../../skills/writing/articles/article-writing/SKILL.md",
+  "edit_skill": "../../skills/writing/articles/pishi-normalno/SKILL.md",
+  "max_revision_returns": 2
+}

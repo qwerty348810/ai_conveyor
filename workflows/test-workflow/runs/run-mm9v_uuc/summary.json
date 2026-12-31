@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "stages": {
+    "planning": "passed",
+    "execution": "passed",
+    "review": "passed"
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "issue": null
+}

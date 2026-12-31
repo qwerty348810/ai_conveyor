@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "issue": null,
+  "scenario": "success",
+  "started": "2026-12-31T07:24:05.914626+00:00",
+  "cli": null,
+  "stages": {
+    "planning": "passed",
+    "execution": "passed",
+    "review": "passed"
+  },
+  "attempts": {
+    "planning": 1,
+    "execution": 1,
+    "review": 1
+  },
+  "required": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "verified": [
+    "spaces",
+    "duplicates",
+    "empty"
+  ],
+  "interruptions": [],
+  "finished": "2026-12-31T07:24:06.130782+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "topic": "Почему Земля круглая",
+  "facts": [
+    {
+      "url": "https://spaceplace.nasa.gov/planets-round/en/",
+      "title": "NASA Space Place — Why Are Planets Round?",
+      "facts": "Планеты формируются из скоплений вещества. По мере роста массы собственное притяжение стягивает вещество со всех сторон. Вращение может увеличивать ширину планеты вдоль экватора."
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/earth-round.html",
+      "title": "NOAA National Ocean Service — Is the Earth round?",
+      "facts": "Земля шире вдоль экватора из-за вращения. Горы, океанические впадины и неоднородное поле тяжести добавляют неровности."
+    }
+  ]
+}

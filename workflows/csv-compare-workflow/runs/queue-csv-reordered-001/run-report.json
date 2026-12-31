@@ -1,0 +1,40 @@
+{
+  "title": "01-original.csv → 03-reordered.csv",
+  "workflow_name": "Сравнение CSV",
+  "kind": "Локальный прогон",
+  "status": "completed",
+  "started": "2026-12-30T09:03:18.758157+00:00",
+  "finished": "2026-12-30T09:03:18.763788+00:00",
+  "issue": "",
+  "config": {
+    "before": "~/projects/conveyor/workflows/csv-compare-workflow/data/01-original.csv",
+    "after": "~/projects/conveyor/workflows/csv-compare-workflow/data/03-reordered.csv",
+    "key": "id"
+  },
+  "artifacts": {
+    "inputs.json": "Проверенные данные",
+    "comparison.json": "Различия",
+    "SUMMARY.md": "Текстовый итог",
+    "events.jsonl": "Журнал этапов"
+  },
+  "stages": [
+    {
+      "name": "Подготовка CSV",
+      "status": "completed",
+      "attempts": 1,
+      "seconds": 0.002
+    },
+    {
+      "name": "Сравнение строк",
+      "status": "completed",
+      "attempts": 1,
+      "seconds": 0.001
+    },
+    {
+      "name": "Проверка результата",
+      "status": "completed",
+      "attempts": 1,
+      "seconds": 0.001
+    }
+  ]
+}

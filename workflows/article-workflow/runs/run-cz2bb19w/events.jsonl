@@ -1,0 +1,14 @@
+{"time": "2026-12-30T07:01:52+00:00", "stage": "research", "status": "started", "detail": ""}
+{"time": "2026-12-30T07:01:54+00:00", "stage": "article", "status": "failed", "detail": "Этап research не завершился. Журнал в ~/projects/conveyor/article-workflow/runs/run-cz2bb19w/research-1.log."}
+{"time": "2026-12-30T07:04:23+00:00", "stage": "research", "status": "fallback_completed", "detail": "NOAA и Met Office, открыт оригинал каждой страницы."}
+{"time": "2026-12-30T07:04:23+00:00", "stage": "draft", "status": "fallback_completed", "detail": "Текущая сессия агент, скилл article-writing."}
+{"time": "2026-12-30T07:04:24+00:00", "stage": "edit", "status": "fallback_completed", "detail": "Скилл «Пиши нормально», строгий аудит пройден."}
+{"time": "2026-12-30T07:04:24+00:00", "stage": "review", "status": "fallback_completed", "detail": "160 слов, сверено с источниками. Отдельная сессия CLI недоступна."}
+{"time": "2026-12-30T07:04:24+00:00", "stage": "article", "status": "ready", "detail": "160 слов"}
+{"time": "2026-12-30T07:06:21+00:00", "stage": "telegram", "status": "blocked", "detail": "Telegram Web требует авторизации. В Telegram Desktop не удалось подтвердить, что по ID 5255565288 открыт нужный канал или группа. Отправки не было."}
+{"time": "2026-12-30T07:11:24+00:00", "stage": "telegram", "status": "diagnostics_recorded", "detail": "Дополнение после прогона. Расширение Playwright в Chrome не найдено. Chrome открыл Telegram Web, выполнение JavaScript через AppleScript отключено. Для Telegram Web требовался вход. В открытом Telegram Desktop переход по ID не подтвердил нужный канал или группу."}
+{"time": "2026-12-30T07:11:24+00:00", "stage": "run", "status": "partial", "detail": "Статья проверена. Публикация заблокирована, сообщение не отправлялось. Итог в SUMMARY.md."}
+{"time": "2026-12-30T07:17:33+00:00", "stage": "article", "status": "ready", "detail": "160 слов"}
+{"time": "2026-12-30T07:19:48+00:00", "stage": "telegram", "status": "started", "detail": "Пользователь подтвердил скриншотом группу Presse-papier и ID 5255565288. Активное окно Telegram Desktop совпало с названием."}
+{"time": "2026-12-30T07:24:46+00:00", "stage": "telegram", "status": "verified", "detail": "SUMMARY.md"}
+{"time": "2026-12-30T07:28:32+00:00", "stage": "telegram", "status": "verified", "detail": "SUMMARY.md"}
