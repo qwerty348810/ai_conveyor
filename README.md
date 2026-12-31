@@ -1,5 +1,12 @@
 # AI Conveyor — конвейеры задач для CLI-агентов (Codex, Claude Code, GLM)
 
+**AI Conveyor** — task pipelines for repetitive work with AI CLI agents (Codex CLI,
+Claude Code, GLM and others): a JSON queue, skill-based stages, per-stage checks,
+resume after failure, and a shared HTML run journal. Pure Python, zero dependencies.
+
+Конвейеры повторяющихся задач для CLI-агентов ИИ: очередь, этапы со скиллами,
+проверки каждого этапа, возобновление после сбоя и общий HTML-журнал прогонов.
+
 [Краткая карта папок и файлов](STRUCTURE.md)
 
 ## Идея проекта
